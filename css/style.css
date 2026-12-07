@@ -213,6 +213,26 @@ main{
             }
         }
     }
+
+    #featuredWork{
+        padding: 5% 2%;
+        background-color: #fffffff5;
+        .titre{
+            text-align: center;
+            h1{
+                margin-block: 2%;
+                font-weight: 500;
+                color: #644591;
+            }
+            hr{
+                width: 2rem;
+                margin: auto;
+                height: .2rem;
+                background: linear-gradient(to right, var(--color-secondary), var(--footer-color-secondary));
+                border-radius: 1rem;
+            }
+        }
+    }
 }
 
 
