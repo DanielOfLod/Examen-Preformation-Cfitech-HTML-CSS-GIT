@@ -11,6 +11,7 @@
     --color-tertiary: #d479e7;
     --footer-color-primary: #131c35;
     --footer-color-secondary: #33317c;
+    --texte-gris: #5d5d5d;
 }
 
 body{
@@ -48,7 +49,7 @@ header{
 }
 
 
-/* ACCUEIL */
+/* CORPS */
 /* ======================= */
 main{
     #accueil{
@@ -88,7 +89,7 @@ main{
             }
         }
         .texte{
-
+            padding-bottom: 2rem;
             text-align: center;
             left: auto;
             height: 100%;
@@ -131,13 +132,70 @@ main{
                     border-radius: 50%;
                     position: absolute;
                     top: 15%;
-                    animation: downDissapear 2s ease-out infinite;
+                    animation: downDissapear 1.5s ease-out infinite;
                 }
                     
             }
         }
     }
+
+
+    #aboutMe{
+        /* height: 100dvh; */
+        background-color: var(--bg-color);
+        padding: 15% 5%;
+        .titre{
+            text-align: center;
+            h1{
+                margin-block: 5%;
+                font-weight: 500;
+                color: #644591;
+            }
+            hr{
+                width: 2rem;
+                margin: auto;
+                height: .2rem;
+                background: linear-gradient(to right, var(--color-secondary), var(--footer-color-secondary));
+                border-radius: 1rem;
+            }
+        }
+        .contenu{
+            /* background-color: red; */
+            display: flex;
+            align-items: center;
+            gap: 5%;
+            .image{
+                align-self: center;
+                display: flex;
+                width: 100%;
+                align-items: center;
+                justify-content: center;
+                /* background-color: rgb(0, 173, 199); */
+                img{
+                    width: 100%;
+                    border-radius: .8rem;
+                }
+            }
+            .texte{
+                /* background-color: green; */
+                h1{
+                    font-weight: 500;
+                }
+                p{
+                    color: var(--texte-gris);
+                }
+                .boutons{
+                    background-color: red;
+                    text-wrap: wrap;
+                    .button{
+                        
+                    }
+                }
+            }
+        }
+    }
 }
+
 
 /* ANIMATIONS ACCUEIL */
     @keyframes flotter {
