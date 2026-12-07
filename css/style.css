@@ -410,6 +410,20 @@ main{
                         outline: none;
                     }
             }
+            .bouton{
+                background: linear-gradient(to right, #7786dc, #754199);
+                border: none;
+                border-radius: 1rem;
+                width: 100%;
+                margin-block: 2rem 3rem;
+                padding-block: 3%;
+                color: var(--bg-color);
+                z-index: 3;
+                font-weight: 500;
+            }
+                .bouton:hover{
+                    
+                }
         }
     }
 }
