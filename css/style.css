@@ -365,7 +365,9 @@ main{
             display: flex;
             flex-direction: column;
             align-items: center;
+            font-size: .8rem;
             .doubleInput{
+                width: 100%;
                 display: flex;
                 gap: 2rem;
             }
@@ -374,11 +376,40 @@ main{
                 width: 100%;
                 flex-direction: column;
                 align-items: start;
+                label{
+                    margin-block: 1rem;
+                }
                 input{
                     width: 100%;
+                    background-color: #644591;
+                    border: 1px solid #cf9df1;
+                    border-radius: 1rem;
+                    padding: 3% 5%;
+                    z-index: 3;
+                    color: white;
                 }
+                    input::placeholder{
+                        color: rgba(255, 255, 255, 0.459);
+                    }
+                    input:focus{
+                        outline: none;
+                    }
+                textarea{
+                    width: 100%;
+                    background-color: #644591;
+                    border: 1px solid #cf9df1;
+                    border-radius: 1rem;
+                    padding: 3% 5%;
+                    z-index: 3;
+                    color: white;
+                }
+                    textarea::placeholder{
+                        color: rgba(255, 255, 255, 0.459);
+                    }
+                    textarea:focus{
+                        outline: none;
+                    }
             }
-            
         }
     }
 }
