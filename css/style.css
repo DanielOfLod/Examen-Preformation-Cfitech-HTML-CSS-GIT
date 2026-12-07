@@ -71,6 +71,7 @@ header{
             }
     }
     .menuBurger{
+        background-color: red;
         display: none;
         img{
             width: 40px;
@@ -79,7 +80,11 @@ header{
             display: none;
         }
     }
-    
+        .menuBurger:focus{
+            .menu{
+                display: block;
+            }
+        }
 }
 
 
@@ -268,11 +273,8 @@ main{
         .cardContainer{
             /* background-color: red; */
             padding: 3%;
-            display: grid;
-            grid-template-columns: 1fr 1fr 1fr;
-            grid-template-rows: 1fr 1fr;
-            row-gap: 2rem;
-            column-gap: 2rem;
+            display: flex;
+            flex-wrap: wrap;
             .card{
                 /* background-color: cyan; */
                 border-radius: 1rem;
@@ -548,6 +550,19 @@ footer{
         }
         .menuBurger{
             display: block;
+        }
+    }
+    #featuredWork{
+        .cardContainer{
+            display: flex;
+            flex-direction: column;
+            flex-wrap: wrap;
+            gap: 3rem;
+            /* background-color: red; */
+            
+            .card{
+                width: 100%;
+            }
         }
     }
 }
