@@ -9,6 +9,8 @@
     --bg-color: #f7f7fa;
     --color-secondary: #697ae0;
     --color-tertiary: #d479e7;
+    --footer-color-primary: #131c35;
+    --footer-color-secondary: #33317c;
 }
 
 body{
@@ -129,7 +131,7 @@ main{
                     border-radius: 50%;
                     position: absolute;
                     top: 15%;
-                    animation: downDissapear 3s linear infinite;
+                    animation: downDissapear 2s ease-out infinite;
                 }
                     
             }
@@ -149,11 +151,24 @@ main{
 
     @keyframes downDissapear {
         from{
-            
+
+        }
+        to{
+            transform: translateY(1.5rem);
+            opacity: 0%;
         }
     }
 
 
+/* FOOTER */
+footer{
+    background: linear-gradient(to right, var(--footer-color-primary), var(--footer-color-secondary)) ;
+    padding: 5% 10%;
+}
+
+
+
+/* RESPONSIVENESS */
 @media (max-width: 613px ) {
     header .nav{
         /* display: none; */
