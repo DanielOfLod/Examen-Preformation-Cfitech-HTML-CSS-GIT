@@ -163,7 +163,22 @@ main{
 /* FOOTER */
 footer{
     background: linear-gradient(to right, var(--footer-color-primary), var(--footer-color-secondary)) ;
-    padding: 5% 10%;
+    padding: 3% 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: var(--bg-color);
+    font-size: .6rem;
+    .droite{
+        display: flex;
+        justify-content: space-around;
+        min-width:30%;
+        /* background-color: red; */
+        a{
+            text-decoration: none;
+            color: var(--bg-color);
+        }
+    }
 }
 
 
