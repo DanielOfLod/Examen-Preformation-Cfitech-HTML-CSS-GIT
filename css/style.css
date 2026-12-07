@@ -393,6 +393,11 @@ main{
                     }
                     input:focus{
                         outline: none;
+                        border: 1px solid #6266ee;
+                        background-color: #6c5293;
+                    }
+                    input:active{
+                        border: 1px solid rgb(126, 56, 164);
                     }
                 textarea{
                     width: 100%;
@@ -408,6 +413,8 @@ main{
                     }
                     textarea:focus{
                         outline: none;
+                        border: 1px solid #6266ee;
+                        background-color: #6c5293;
                     }
             }
             .bouton{
@@ -422,7 +429,7 @@ main{
                 font-weight: 500;
             }
                 .bouton:hover{
-                    
+
                 }
         }
     }
