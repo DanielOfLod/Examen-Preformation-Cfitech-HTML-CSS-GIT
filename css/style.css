@@ -427,9 +427,12 @@ main{
                 color: var(--bg-color);
                 z-index: 3;
                 font-weight: 500;
+                transition: .3s;
             }
                 .bouton:hover{
-
+                    transform: translateY(-2px);
+                    transition: .3s;
+                    box-shadow: 0 .8rem 15px 0 #855ddc48;
                 }
         }
     }
