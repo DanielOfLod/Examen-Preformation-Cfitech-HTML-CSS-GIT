@@ -544,6 +544,10 @@ footer{
 
 /* RESPONSIVENESS */
 @media (max-width: 500px ) {
+    *{
+        font-size: 1.2rem;
+    }
+
     header{
         .nav{
             display: none;
@@ -552,6 +556,25 @@ footer{
             display: block;
         }
     }
+
+    #accueil{
+        /* padding: 20% 0; */
+        height: 100dvh;
+        .texte{
+            /* background-color: red; */
+            justify-content: space-around;
+            p{
+                width: 90dvw;
+            }
+        }
+    }
+    
+    #aboutMe{
+        .contenu{
+            flex-direction: column;
+        }
+    }
+    
     #featuredWork{
         .cardContainer{
             display: flex;
