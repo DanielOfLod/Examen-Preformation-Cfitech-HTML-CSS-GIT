@@ -70,6 +70,16 @@ header{
                 transform: scaleX(1);
             }
     }
+    .menuBurger{
+        display: none;
+        img{
+            width: 40px;
+        }
+        .menu{
+            display: none;
+        }
+    }
+    
 }
 
 
@@ -531,8 +541,13 @@ footer{
 
 
 /* RESPONSIVENESS */
-@media (max-width: 613px ) {
-    header .nav{
-        display: none;
+@media (max-width: 500px ) {
+    header{
+        .nav{
+            display: none;
+        }
+        .menuBurger{
+            display: block;
+        }
     }
 }
