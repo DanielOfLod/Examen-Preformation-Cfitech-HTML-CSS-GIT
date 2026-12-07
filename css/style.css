@@ -20,11 +20,15 @@ body{
 }
 
 header{
+    top: 0;
+    z-index: 100;
+    position: sticky;
     background-color: var(--bg-color);
     display: flex;
     justify-content: space-between;
     align-items: center;
     padding: 2% 6%;
+    box-shadow: 0 4px 10px 0 #8f8f8f97;
     .logo{
         h1{
             font-weight: 700;
@@ -143,7 +147,7 @@ main{
 
     #aboutMe{
         /* height: 100dvh; */
-        background-color: var(--bg-color);
+        background-color: #ecececc1;
         padding: 15% 5%;
         .titre{
             text-align: center;
@@ -194,7 +198,7 @@ main{
                     row-gap: .5em;
                     .bouton{
                         background-color: white;
-                        border: 2px solid #e2e2e582;
+                        border: 2px solid #d0d0d282;
                         border-radius: 3rem;
                         padding: 1% 2%;
                         color: var(--footer-color-secondary);
@@ -476,10 +480,12 @@ footer{
         /* background-color: red; */
         a{
             text-decoration: none;
-            color: var(--bg-color);
+            color: #b8b8b8;
             position: relative;
         }
-            
+            a:hover{
+                color: #ffff;
+            }
             a::before {
                 content: "";
                 position: absolute;
