@@ -71,20 +71,29 @@ header{
             }
     }
     .menuBurger{
-        background-color: red;
+        /* background-color: red; */
         display: none;
-        img{
-            width: 40px;
-        }
-        .menu{
+        position: relative;
+        border: none;
+        .burger{
             display: none;
+            border: none;
+            background-color: transparent;
         }
-    }
-        .menuBurger:focus{
-            .menu{
-                display: block;
+        .nav{
+            display: none;
+            gap: 1em;
+            transition: .3s;
+            a{
+                text-decoration: none;
             }
         }
+        button{
+            img{
+                width: 50px;
+            }
+        }
+    }
 }
 
 
@@ -370,7 +379,7 @@ main{
                 /* background-color: 50% var(--bg-color); */
                 width: 4rem;
                 height: 4rem;
-                background-color: rgba(255, 255, 255, 0.619);
+                background-color: rgba(255, 255, 255, 0.695);
             }
             .forme:nth-child(1){
                 border-radius: 1rem;
@@ -549,11 +558,37 @@ footer{
     }
 
     header{
-        .nav{
-            display: none;
+        .logo{
+            h1{
+                font-size: 2rem;
+            }
         }
+        .nav{
+            display: none;    
+        }
+        
         .menuBurger{
             display: block;
+            .burger{
+                display: block;
+                position: relative;
+            }
+            .nav{
+                opacity: 0;
+                transition: .3s;    
+            }
+            .nav.active{
+                display: flex;
+                border: 3px solid var(--accent-color);
+                border-radius: 10px;
+                position: absolute;
+                right: 0;
+                flex-direction: column;
+                flex-wrap: nowrap;
+                padding-inline: 3%;
+                opacity: 1;
+                transition: .3s; 
+            }
         }
     }
 
@@ -585,6 +620,24 @@ footer{
             
             .card{
                 width: 100%;
+            }
+        }
+    }
+
+    #letsWorkTogether{
+        padding: 0% 0%;
+        .texte{
+            h1{
+                font-size: 3em;
+            }
+            p{
+                font-size: 1.5em;
+            }
+            .doubleInput{
+                flex-direction: column;
+            }
+            form{
+                width: 90dvw;
             }
         }
     }
