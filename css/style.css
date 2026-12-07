@@ -232,6 +232,67 @@ main{
                 border-radius: 1rem;
             }
         }
+        .cardContainer{
+            /* background-color: red; */
+            padding: 3%;
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            grid-template-rows: 1fr 1fr;
+            row-gap: 2rem;
+            column-gap: 2rem;
+            .card{
+                /* background-color: cyan; */
+                border-radius: 1rem;
+                overflow: hidden;
+                display: flex;
+                flex-direction: column;
+                align-items: start;
+                box-shadow: 0 2px 5px 0 #e6e6e9;
+                img{
+                    object-position: center top;
+                    width: 100%;
+                    border-radius: 1rem 1rem 0 0;
+                    object-fit: cover;
+                    margin-block: -1rem;
+                }
+                .texte{
+                    display: flex;
+                    flex-direction: column;
+                    flex-wrap: wrap;
+                    gap: .5rem;
+                    background-color: #ffffff;
+                    width: 100%;
+                    font-size: .5rem;
+                    padding: 7%;
+                    border-radius: 0 0 1rem 1rem;
+                    .boutons{
+                        /* background-color: red; */
+                        display: flex;
+                        flex-wrap: wrap;
+                        gap: 3%;
+                        padding-inline: 1%;
+                        row-gap: .5em;
+                            .bouton{
+                                background-color: rgba(238, 238, 238, 0.522);
+                                border-radius: 3rem;
+                                border: none;
+                                padding: 2% 6%;
+                                color: var(--footer-color-secondary);
+                                font-weight: 500;
+                                font-size: .5rem;
+                                transition: .3s;
+                            }
+                                .bouton:hover{
+                                    background-color: var(--color-main-mauve);
+                                    color: #f7f7fa;
+                                }
+                    }
+                    p{
+                        color: var(--texte-gris);
+                    }
+                }
+            }
+        }
     }
 }
 
