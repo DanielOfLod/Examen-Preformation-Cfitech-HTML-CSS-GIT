@@ -501,9 +501,12 @@ footer{
             text-decoration: none;
             color: #b8b8b8;
             position: relative;
+            transition: .3s;
         }
             a:hover{
                 color: #ffff;
+                transform: translateY(-1px);
+                transition: .3s;
             }
             a::before {
                 content: "";
@@ -530,6 +533,6 @@ footer{
 /* RESPONSIVENESS */
 @media (max-width: 613px ) {
     header .nav{
-        /* display: none; */
+        display: none;
     }
 }
