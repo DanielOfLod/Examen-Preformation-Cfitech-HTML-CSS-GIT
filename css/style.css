@@ -605,6 +605,9 @@ footer{
     }
     
     #aboutMe{
+        h1{
+            font-size: 3em;
+        }
         .contenu{
             flex-direction: column;
         }
